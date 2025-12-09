@@ -27,7 +27,12 @@ if (isWebhook) {
     res.sendStatus(200)
   })
 
-  const port = process.env.PORT || 3000
+  // Add health check endpoint for Leapcell
+  app.get('/kaithheathcheck', (req, res) => {
+    res.status(200).send('OK')
+  })
+
+  const port = process.env.PORT || 8080
   app.listen(port, async () => {
     console.log(`Server running on port ${port}`)
     try {
