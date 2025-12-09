@@ -3,11 +3,13 @@
     "private": true,
     "type": "module",
     "scripts": {
+        "start": "node bots/telegram.js",
         "build": "vite build",
         "dev": "vite",
         "set-webhook": "node setWebhook.js"
     },
     "dependencies": {
+        "express": "^4.18.0",
         "mongodb": "^6.0.0",
         "node-telegram-bot-api": "^0.66.0",
         "dotenv": "^16.0.0"
